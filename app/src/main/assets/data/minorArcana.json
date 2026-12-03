@@ -1,0 +1,796 @@
+[
+    {
+        "TypeCard": [
+            "Marseille",
+            "Rider"
+        ],
+        "historyBastos": "En el Tarot de Marsella, el palo de Bastos representa el fuego, la energía vital, la acción y la voluntad creadora. Su origen simbólico se asocia con el cetro o vara como instrumento de poder, emblema de liderazgo y conexión con la fuerza espiritual activa. En este mazo, los Bastos aparecen como ramas floridas o varas cruzadas, sin escenas figurativas, lo que deja la interpretación abierta al simbolismo puro del número y del elemento. Cada carta expresa distintas fases de la energía creativa: desde el impulso inicial hasta la consolidación o el agotamiento de la acción. En el contexto histórico del Marsella, los Bastos también reflejaban el mundo del trabajo, el esfuerzo físico y la expansión material, vinculando el fuego con el progreso humano. En el Rider-Waite, los Bastos conservan su asociación con el fuego, la creatividad y la voluntad, pero adquieren un lenguaje visual mucho más narrativo. Pamela Colman Smith ilustró cada carta con escenas que representan luchas, logros o desafíos, dando un sentido más psicológico y humano al palo. Así, los Bastos se convirtieron en el símbolo del espíritu emprendedor, de la pasión interior y del crecimiento personal a través de la acción. Mientras que en el Marsella el fuego es una fuerza abstracta y cósmica, en el Rider-Waite se manifiesta como experiencia vital, mostrando al ser humano enfrentando los retos y recompensas de su propio poder creador.",
+        "historyCopas": "En el Tarot de Marsella, el palo de Copas está ligado al elemento agua y representa el mundo de las emociones, los sentimientos, el amor y la espiritualidad. Su origen simbólico proviene del cáliz, un recipiente sagrado que contiene la esencia de la vida y alude al alma humana como vaso del espíritu. En las cartas del Marsella, las copas se muestran de forma geométrica y ornamental, sin escenas figurativas, invitando a una lectura más contemplativa. Cada número o figura refleja diferentes estados del corazón y del espíritu, desde la plenitud emocional hasta el vacío o la pérdida. En su contexto histórico, este palo evocaba tanto la devoción religiosa como los vínculos afectivos y la búsqueda de armonía interior. En el mazo Rider-Waite, las Copas conservan su asociación con el agua y el amor, pero se enriquecen con escenas detalladas que narran experiencias humanas relacionadas con la emoción y la intuición. Pamela Colman Smith ilustró este palo con imágenes de relaciones, celebraciones y procesos emocionales, mostrando las distintas facetas del corazón humano. Las Copas en el Rider-Waite representan la conexión con los demás, la empatía, la inspiración y la vida interior. A diferencia del enfoque más simbólico del Marsella, aquí el agua fluye en historias visibles que reflejan el crecimiento emocional, los lazos afectivos y la transformación espiritual a través de la experiencia sentimental.",
+        "historyEspadas": "En el Tarot de Marsella, el palo de Espadas está asociado al elemento aire y simboliza el pensamiento, la razón, el conflicto y la justicia. Su origen se vincula con la espada como instrumento de poder y discernimiento, capaz de cortar la ilusión y revelar la verdad. En este mazo, las espadas aparecen dispuestas de forma simétrica y abstracta, sin figuras humanas, lo que otorga un carácter más conceptual al palo. Cada carta expresa distintas etapas del intelecto y del enfrentamiento con los desafíos mentales o morales, desde la claridad y el orden hasta la tensión y el dolor. En su trasfondo medieval, las espadas también evocaban la nobleza, la guerra y la defensa del honor, reflejando el vínculo entre razón y fuerza. En el Rider-Waite, las Espadas mantienen su conexión con el aire, pero adquieren un tono más psicológico y humano. Pamela Colman Smith representó en cada carta escenas que expresan angustia, lucha, sacrificio y toma de decisiones, mostrando el poder —y el peso— del pensamiento. Este palo se convirtió en un espejo de la mente humana, donde las ideas pueden ser tanto herramientas de liberación como fuentes de sufrimiento. Mientras que en el Marsella las Espadas simbolizan la lógica y la justicia divina, en el Rider-Waite revelan la dimensión emocional del conflicto mental, invitando a reconocer cómo la razón, el juicio y la palabra pueden construir o destruir según su uso.",
+        "historyOros": "En el Tarot de Marsella, el palo de Oros representa el elemento tierra y está vinculado al mundo material, la prosperidad, el trabajo y la estabilidad. Sus símbolos derivan de las antiguas monedas o discos, asociados con la riqueza y el valor tangible. En este mazo, los Oros se presentan como figuras geométricas decoradas, sin escenas narrativas, lo que refuerza su sentido abstracto y universal. Cada carta expresa distintos aspectos del esfuerzo humano por concretar y mantener la materia: desde la siembra y la acumulación hasta la pérdida o el equilibrio. En el contexto histórico del Marsella, los Oros reflejaban la relación entre el esfuerzo físico, la productividad y la conexión con el orden terrenal y natural. En el Rider-Waite, el palo de Oros —también llamado Pentáculos— conserva su asociación con la tierra, pero se transforma en una historia visual sobre el trabajo, la seguridad y la realización personal. Pamela Colman Smith ilustró cada carta con escenas de la vida cotidiana, mostrando agricultores, artesanos, comerciantes y figuras que simbolizan el valor del esfuerzo, la gratitud y la administración de los recursos. Los Oros en este mazo no solo representan dinero o bienes, sino también la construcción de una vida con propósito y equilibrio. A diferencia del enfoque simbólico del Marsella, el Rider-Waite da rostro humano a la materia, mostrando cómo la abundancia, la disciplina y la conexión con lo tangible pueden convertirse en caminos hacia la plenitud y la armonía interior."
+    },
+    {
+        "id": 100,
+        "suit": "Bastos",
+        "name": "As de Bastos",
+        "file": "arcanosmenores/bastosas",
+        "meaning": {
+            "upright": "Comienzos creativos, inspiración.",
+            "reversed": "Bloqueo creativo, falta de iniciativa."
+        },
+        "history": "En los mazos marselleses del siglo XVIII el baston ardiente marcaba el impulso creativo de los gremios artesanos.",
+        "elemento": "Fuego",
+        "astrologia": "Sol / Fuego puro",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 101,
+        "suit": "Bastos",
+        "name": "Dos de Bastos",
+        "file": "arcanosmenores/bastos2",
+        "meaning": {
+            "upright": "Planificación, visión a futuro.",
+            "reversed": "Indecisión, falta de planificación."
+        },
+        "history": "El segundo basto fue ligado por impresores venecianos a los planes mercantiles que cruzaban mares y provincias.",
+        "elemento": "Fuego",
+        "astrologia": "Marte en Aries",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 102,
+        "suit": "Bastos",
+        "name": "Tres de Bastos",
+        "file": "arcanosmenores/bastos3",
+        "meaning": {
+            "upright": "Expansión, comercio, espera de resultados.",
+            "reversed": "Retrasos, falta de crecimiento."
+        },
+        "history": "Los grabadores de Dijon mostraron tres bastos navegando juntos, recordando las expediciones que ampliaron el comercio europeo.",
+        "elemento": "Fuego",
+        "astrologia": "Sol en Aries",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 103,
+        "suit": "Bastos",
+        "name": "Cuatro de Bastos",
+        "file": "arcanosmenores/bastos4",
+        "meaning": {
+            "upright": "Celebración, hogar, estabilidad.",
+            "reversed": "Inestabilidad doméstica, celebración retrasada."
+        },
+        "history": "Las primeras ediciones de Besancon destacaban cuatro bastos elevados como arco festivo para honrar alianzas comunitarias.",
+        "elemento": "Fuego",
+        "astrologia": "Venus en Aries",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 104,
+        "suit": "Bastos",
+        "name": "Cinco de Bastos",
+        "file": "arcanosmenores/bastos5",
+        "meaning": {
+            "upright": "Conflicto, competencia, pruebas.",
+            "reversed": "Evitar confrontaciones, conflictos internos."
+        },
+        "history": "En mazos victorianos cinco aprendices practicaban esgrima con bastos, reflejando rivalidades de gremio sin sangre.",
+        "elemento": "Fuego",
+        "astrologia": "Saturno en Leo",
+        "respuesta": "No"
+    },
+    {
+        "id": 105,
+        "suit": "Bastos",
+        "name": "Seis de Bastos",
+        "file": "arcanosmenores/bastos6",
+        "meaning": {
+            "upright": "Victoria pública, reconocimiento.",
+            "reversed": "Falsas glorias, arrogancia."
+        },
+        "history": "El triunfo con laureles proviene de relatos romanos que inspiraron a Etteilla a dibujar un cortejo victorioso en este seis.",
+        "elemento": "Fuego",
+        "astrologia": "Júpiter en Leo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 106,
+        "suit": "Bastos",
+        "name": "Siete de Bastos",
+        "file": "arcanosmenores/bastos7",
+        "meaning": {
+            "upright": "Defensa, posición sólida.",
+            "reversed": "Agotamiento por defenderse, perder terreno."
+        },
+        "history": "Los talleres catalanes representaron el bastion defensivo de montaneros, inspirando la escena del siete resistiendo.",
+        "elemento": "Fuego",
+        "astrologia": "Marte en Leo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 107,
+        "suit": "Bastos",
+        "name": "Ocho de Bastos",
+        "file": "arcanosmenores/bastos8",
+        "meaning": {
+            "upright": "Movimiento rápido, comunicación.",
+            "reversed": "Retrasos, noticias demoradas."
+        },
+        "history": "En grabados georgianos el vuelo de bastos alude a correos rapidos que unian capitales y aceleraban noticias.",
+        "elemento": "Fuego",
+        "astrologia": "Mercurio en Sagitario",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 108,
+        "suit": "Bastos",
+        "name": "Nueve de Bastos",
+        "file": "arcanosmenores/bastos9",
+        "meaning": {
+            "upright": "Resistencia, defensa cercana al final.",
+            "reversed": "Fatiga, rendición ante la presión."
+        },
+        "history": "La guardia exhausta del nueve reproduce cronicones medievales sobre milicias fronterizas que luchaban sin descanso.",
+        "elemento": "Fuego",
+        "astrologia": "Luna en Sagitario",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 109,
+        "suit": "Bastos",
+        "name": "Diez de Bastos",
+        "file": "arcanosmenores/bastos10",
+        "meaning": {
+            "upright": "Carga excesiva, responsabilidad.",
+            "reversed": "Alivio de carga, delegar responsabilidades."
+        },
+        "history": "El diez hereda la imagen de campesinos galos cargando haces, simbolo de obligaciones acumuladas tras la cosecha.",
+        "elemento": "Fuego",
+        "astrologia": "Saturno en Sagitario",
+        "respuesta": "No"
+    },
+    {
+        "id": 110,
+        "suit": "Copas",
+        "name": "As de Copas",
+        "file": "arcanosmenores/copasas",
+        "meaning": {
+            "upright": "Amor nuevo, apertura emocional.",
+            "reversed": "Bloqueo emocional, cierre."
+        },
+        "history": "El as de copas se remonta a ritos marianos donde la vasija rebosante prometia bendiciones renovadas.",
+        "elemento": "Agua",
+        "astrologia": "Agua pura",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 111,
+        "suit": "Copas",
+        "name": "Dos de Copas",
+        "file": "arcanosmenores/copas2",
+        "meaning": {
+            "upright": "Unión, asociación.",
+            "reversed": "Separación, desacuerdo."
+        },
+        "history": "Las dos copas celebran pactos nupciales descritos en manuales italianos de cartomancia del siglo XVIII.",
+        "elemento": "Agua",
+        "astrologia": "Venus en Cáncer",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 112,
+        "suit": "Copas",
+        "name": "Tres de Copas",
+        "file": "arcanosmenores/copas3",
+        "meaning": {
+            "upright": "Celebración, comunidad.",
+            "reversed": "Alejamientos, falta de apoyo."
+        },
+        "history": "Cronicas inglesas refieren banquetes de gremios, origen del trio de copas que brinda por la camaraderia.",
+        "elemento": "Agua",
+        "astrologia": "Mercurio en Cáncer",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 113,
+        "suit": "Copas",
+        "name": "Cuatro de Copas",
+        "file": "arcanosmenores/copas4",
+        "meaning": {
+            "upright": "Aburrimiento, introspección.",
+            "reversed": "Apertura, nuevas oportunidades emocionales."
+        },
+        "history": "Los medallones del cuatro evocan el retiro monastico, cuando se examinaban deseos antes de aceptar nuevas ofrendas.",
+        "elemento": "Agua",
+        "astrologia": "Luna en Cáncer",
+        "respuesta": "No"
+    },
+    {
+        "id": 114,
+        "suit": "Copas",
+        "name": "Cinco de Copas",
+        "file": "arcanosmenores/copas5",
+        "meaning": {
+            "upright": "Pérdida, duelo.",
+            "reversed": "Aceptación, avanzar."
+        },
+        "history": "Versiones antiguas muestran una copa derramada en memoria de perdidas durante pestes urbanas.",
+        "elemento": "Agua",
+        "astrologia": "Marte en Escorpio",
+        "respuesta": "No"
+    },
+    {
+        "id": 115,
+        "suit": "Copas",
+        "name": "Seis de Copas",
+        "file": "arcanosmenores/copas6",
+        "meaning": {
+            "upright": "Nostalgia, recuerdos.",
+            "reversed": "Anclaje al pasado, dificultad para avanzar."
+        },
+        "history": "Las ilustraciones de Rider Waite recuperan juegos infantiles victorianos para hablar de recuerdos dulces en el seis.",
+        "elemento": "Agua",
+        "astrologia": "Sol en Escorpio",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 116,
+        "suit": "Copas",
+        "name": "Siete de Copas",
+        "file": "arcanosmenores/copas7",
+        "meaning": {
+            "upright": "Opciones, fantasía.",
+            "reversed": "Ilusiones disipadas, elección clara."
+        },
+        "history": "Los siete vasos flotantes provienen de catalogos esotericos que advertian sobre fantasias sin fundamento.",
+        "elemento": "Agua",
+        "astrologia": "Venus en Escorpio",
+        "respuesta": "No"
+    },
+    {
+        "id": 117,
+        "suit": "Copas",
+        "name": "Ocho de Copas",
+        "file": "arcanosmenores/copas8",
+        "meaning": {
+            "upright": "Partir, buscar algo más.",
+            "reversed": "Resistencia a dejar atrás, estancamiento."
+        },
+        "history": "El ocho representa al peregrino alquimico que abandona placeres faciles, segun manuscritos rosacruces.",
+        "elemento": "Agua",
+        "astrologia": "Saturno en Piscis",
+        "respuesta": "No"
+    },
+    {
+        "id": 118,
+        "suit": "Copas",
+        "name": "Nueve de Copas",
+        "file": "arcanosmenores/copas9",
+        "meaning": {
+            "upright": "Satisfacción, deseos cumplidos.",
+            "reversed": "Falsas satisfacciones, superficialidad."
+        },
+        "history": "Los artesanos napolitanos llamaron a este nueve la carta del hostalero satisfecho, guardian de deseos cumplidos.",
+        "elemento": "Agua",
+        "astrologia": "Júpiter en Piscis",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 119,
+        "suit": "Copas",
+        "name": "Diez de Copas",
+        "file": "arcanosmenores/copas10",
+        "meaning": {
+            "upright": "Hogar feliz, plenitud familiar.",
+            "reversed": "Problemas domésticos, ilusiones rotas."
+        },
+        "history": "El diez de copas mezcla tradiciones irlandesas de arco iris familiar con la idea cabalistica de plenitud emocional.",
+        "elemento": "Agua",
+        "astrologia": "Marte en Piscis",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 120,
+        "suit": "Espadas",
+        "name": "As de Espadas",
+        "file": "arcanosmenores/espadasas",
+        "meaning": {
+            "upright": "Claridad, verdad, decisión.",
+            "reversed": "Confusión, bloqueo mental."
+        },
+        "history": "Los grabados de Marsella muestran la espada alzada como juramento de verdad, legado de la justicia francesa.",
+        "elemento": "Aire",
+        "astrologia": "Aire puro",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 121,
+        "suit": "Espadas",
+        "name": "Dos de Espadas",
+        "file": "arcanosmenores/espadas2",
+        "meaning": {
+            "upright": "Indecisión, bloqueo emocional.",
+            "reversed": "Decisión, apertura."
+        },
+        "history": "El dos de espadas imita duelos rituales del Renacimiento, donde la tregua dependia de mantener el equilibrio.",
+        "elemento": "Aire",
+        "astrologia": "Luna en Libra",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 122,
+        "suit": "Espadas",
+        "name": "Tres de Espadas",
+        "file": "arcanosmenores/espadas3",
+        "meaning": {
+            "upright": "Dolor, traición, separación.",
+            "reversed": "Sanación, liberación del dolor."
+        },
+        "history": "El corazon traspasado tiene raices en emblemas religiosos que hablaban del dolor redentor.",
+        "elemento": "Aire",
+        "astrologia": "Saturno en Libra",
+        "respuesta": "No"
+    },
+    {
+        "id": 123,
+        "suit": "Espadas",
+        "name": "Cuatro de Espadas",
+        "file": "arcanosmenores/espadas4",
+        "meaning": {
+            "upright": "Descanso, recuperación.",
+            "reversed": "Agitación, incapacidad para descansar."
+        },
+        "history": "Las cronicas de San Benito inspiran el reposo vigilado del cuatro, recordando rezos sobre armaduras.",
+        "elemento": "Aire",
+        "astrologia": "Júpiter en Libra",
+        "respuesta": "No"
+    },
+    {
+        "id": 124,
+        "suit": "Espadas",
+        "name": "Cinco de Espadas",
+        "file": "arcanosmenores/espadas5",
+        "meaning": {
+            "upright": "Derrota, conflicto, ego herido.",
+            "reversed": "Resolución, compromiso."
+        },
+        "history": "El cinco refleja escaramuzas campales descritas por Thoth, destacando la victoria amarga de los oportunistas.",
+        "elemento": "Aire",
+        "astrologia": "Venus en Acuario",
+        "respuesta": "No"
+    },
+    {
+        "id": 125,
+        "suit": "Espadas",
+        "name": "Seis de Espadas",
+        "file": "arcanosmenores/espadas6",
+        "meaning": {
+            "upright": "Transición, viaje, recuperación.",
+            "reversed": "Resistencia al cambio, estancamiento."
+        },
+        "history": "Navegantes tudor dieron fama al seis al contarlo como carta de travesias seguras hacia nuevas costas.",
+        "elemento": "Aire",
+        "astrologia": "Mercurio en Acuario",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 126,
+        "suit": "Espadas",
+        "name": "Siete de Espadas",
+        "file": "arcanosmenores/espadas7",
+        "meaning": {
+            "upright": "Estrategia, astucia, discreción.",
+            "reversed": "Engaño descubierto, culpa."
+        },
+        "history": "Los sietes piratas simbolizan estrategias y enganos relatados por folletos ingleses del siglo XVII.",
+        "elemento": "Aire",
+        "astrologia": "Luna en Acuario",
+        "respuesta": "No"
+    },
+    {
+        "id": 127,
+        "suit": "Espadas",
+        "name": "Ocho de Espadas",
+        "file": "arcanosmenores/espadas8",
+        "meaning": {
+            "upright": "Limitación, bloqueo mental.",
+            "reversed": "Liberación, nueva perspectiva."
+        },
+        "history": "El ocho describe cepos judiciales empleados por el Parlamento, que limitaban movimientos aunque dejaban la mente alerta.",
+        "elemento": "Aire",
+        "astrologia": "Júpiter en Géminis",
+        "respuesta": "No"
+    },
+    {
+        "id": 128,
+        "suit": "Espadas",
+        "name": "Nueve de Espadas",
+        "file": "arcanosmenores/espadas9",
+        "meaning": {
+            "upright": "Ansiedad, pesadillas, preocupación.",
+            "reversed": "Alivio, superar miedos."
+        },
+        "history": "Grabados alemanes mostraron pesadillas que se disipan al alba, origen del nueve de espadas.",
+        "elemento": "Aire",
+        "astrologia": "Marte en Géminis",
+        "respuesta": "No"
+    },
+    {
+        "id": 129,
+        "suit": "Espadas",
+        "name": "Diez de Espadas",
+        "file": "arcanosmenores/espadas10",
+        "meaning": {
+            "upright": "Final doloroso, traición.",
+            "reversed": "Recuperación después del colapso."
+        },
+        "history": "El diez recoge baladas sobre traiciones cortesanas, dramatizando la caida final antes del renacer.",
+        "elemento": "Aire",
+        "astrologia": "Sol en Géminis",
+        "respuesta": "No"
+    },
+    {
+        "id": 130,
+        "suit": "Oros",
+        "name": "As de Oros",
+        "file": "arcanosmenores/orosas",
+        "meaning": {
+            "upright": "Prosperidad, oportunidad material.",
+            "reversed": "Oportunidad perdida, inseguridad financiera."
+        },
+        "history": "La moneda central del as procede de sellos mercantiles florentinos que prometian prosperidad material.",
+        "elemento": "Tierra",
+        "astrologia": "Tierra pura",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 131,
+        "suit": "Oros",
+        "name": "Dos de Oros",
+        "file": "arcanosmenores/oros2",
+        "meaning": {
+            "upright": "Equilibrio, manejo de recursos.",
+            "reversed": "Desequilibrio, mala administración."
+        },
+        "history": "El malabarista del dos deriva de artistas ambulantes que equilibraban ingresos en ferias medievales.",
+        "elemento": "Tierra",
+        "astrologia": "Júpiter en Capricornio",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 132,
+        "suit": "Oros",
+        "name": "Tres de Oros",
+        "file": "arcanosmenores/oros3",
+        "meaning": {
+            "upright": "Trabajo en equipo, maestría.",
+            "reversed": "Falla en colaboración, ego en proyectos."
+        },
+        "history": "Los tres de oros celebran fraternidades de constructores, siguiendo planos goticos compartidos.",
+        "elemento": "Tierra",
+        "astrologia": "Marte en Capricornio",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 133,
+        "suit": "Oros",
+        "name": "Cuatro de Oros",
+        "file": "arcanosmenores/oros4",
+        "meaning": {
+            "upright": "Apego, retención, seguridad material.",
+            "reversed": "Estancamiento financiero, avaricia."
+        },
+        "history": "En el cuatro, banqueros genoveses preservaban cofres cerrados para resguardar capital en tiempos de guerra.",
+        "elemento": "Tierra",
+        "astrologia": "Sol en Capricornio",
+        "respuesta": "No"
+    },
+    {
+        "id": 134,
+        "suit": "Oros",
+        "name": "Cinco de Oros",
+        "file": "arcanosmenores/oros5",
+        "meaning": {
+            "upright": "Privación, necesidad.",
+            "reversed": "Recuperación, ayuda recibida."
+        },
+        "history": "El cinco recuerda hospitales templarios que socorria a los pobres durante inviernos crueles.",
+        "elemento": "Tierra",
+        "astrologia": "Mercurio en Tauro",
+        "respuesta": "No"
+    },
+    {
+        "id": 135,
+        "suit": "Oros",
+        "name": "Seis de Oros",
+        "file": "arcanosmenores/oros6",
+        "meaning": {
+            "upright": "Generosidad, intercambio.",
+            "reversed": "Desigualdad, egoísmo."
+        },
+        "history": "El seis cita relatos de benefactores burgueses que distribuian limosnas ante los gremios.",
+        "elemento": "Tierra",
+        "astrologia": "Luna en Tauro",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 136,
+        "suit": "Oros",
+        "name": "Siete de Oros",
+        "file": "arcanosmenores/oros7",
+        "meaning": {
+            "upright": "Paciencia, cosecha futura.",
+            "reversed": "Impaciencia, falta de fruto."
+        },
+        "history": "Los aprendices del siete estudian calendarios agricolas renacentistas antes de cosechar recompensas.",
+        "elemento": "Tierra",
+        "astrologia": "Saturno en Tauro",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 137,
+        "suit": "Oros",
+        "name": "Ocho de Oros",
+        "file": "arcanosmenores/oros8",
+        "meaning": {
+            "upright": "Práctica, trabajo detallado.",
+            "reversed": "Perfeccionismo, trabajo sin recompensa."
+        },
+        "history": "El ocho retrata talleres de orfebreria en Amberes donde la practica constante forjaba maestria.",
+        "elemento": "Tierra",
+        "astrologia": "Sol en Virgo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 138,
+        "suit": "Oros",
+        "name": "Nueve de Oros",
+        "file": "arcanosmenores/oros9",
+        "meaning": {
+            "upright": "Autosuficiencia, logro material.",
+            "reversed": "Aislamiento, falsa independencia."
+        },
+        "history": "Los huertos del nueve se inspiran en fincas toscanas administradas por mujeres autónomas.",
+        "elemento": "Tierra",
+        "astrologia": "Venus en Virgo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 139,
+        "suit": "Oros",
+        "name": "Diez de Oros",
+        "file": "arcanosmenores/oros10",
+        "meaning": {
+            "upright": "Legado, estabilidad familiar.",
+            "reversed": "Problemas familiares, pérdida."
+        },
+        "history": "El diez muestra los blasones familiares que aseguraban herencias y redes comerciales entre generaciones.",
+        "elemento": "Tierra",
+        "astrologia": "Mercurio en Virgo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 140,
+        "suit": "Bastos",
+        "name": "Sota de Bastos",
+        "file": "arcanosmenores/bastossota",
+        "meaning": {
+            "upright": "Mensajero, entusiasmo juvenil.",
+            "reversed": "Inmadurez, noticias retrasadas."
+        },
+        "history": "La sota de bastos evoca a los pajes mensajeros que anunciaban decretos en las cortes provenzales.",
+        "elemento": "Fuego",
+        "astrologia": "Fuego / Aries-Leo-Sagitario",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 141,
+        "suit": "Bastos",
+        "name": "Caballo de Bastos",
+        "file": "arcanosmenores/bastoscaballo",
+        "meaning": {
+            "upright": "Acción impulsiva, viaje corto.",
+            "reversed": "Impulsividad sin dirección."
+        },
+        "history": "El caballo de bastos se basa en cronistas que narraron campanas rapidas de jinetes aragoneses.",
+        "elemento": "Fuego",
+        "astrologia": "Sagitario / Aries",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 142,
+        "suit": "Bastos",
+        "name": "Reina de Bastos",
+        "file": "arcanosmenores/bastosreina",
+        "meaning": {
+            "upright": "Carisma, creatividad y liderazgo.",
+            "reversed": "Dominancia, celos."
+        },
+        "history": "La reina de bastos retoma arquetipos de sacerdotisas solares veneradas en mitos mediterraneos.",
+        "elemento": "Fuego",
+        "astrologia": "Leo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 143,
+        "suit": "Bastos",
+        "name": "Rey de Bastos",
+        "file": "arcanosmenores/bastosrey",
+        "meaning": {
+            "upright": "Visión, autoridad creativa.",
+            "reversed": "Tiranía, impaciencia."
+        },
+        "history": "El rey de bastos fusiona la figura del monarca constructor con lideres visionarios del comercio colonial.",
+        "elemento": "Fuego",
+        "astrologia": "Aries",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 144,
+        "suit": "Copas",
+        "name": "Sota de Copas",
+        "file": "arcanosmenores/copassota",
+        "meaning": {
+            "upright": "Sensibilidad, propuesta emocional.",
+            "reversed": "Idealismo ingenuo."
+        },
+        "history": "La sota de copas recuerda a los pajes de torneos que ofrecian copas ceremoniales a los campeones.",
+        "elemento": "Agua",
+        "astrologia": "Agua / Cáncer-Escorpio-Piscis",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 145,
+        "suit": "Copas",
+        "name": "Caballo de Copas",
+        "file": "arcanosmenores/copascaballo",
+        "meaning": {
+            "upright": "Mensajero afectivo, romanticismo activo.",
+            "reversed": "Drama emocional, promesas vacías."
+        },
+        "history": "El caballo de copas nace de romances medievales donde el mensajero llevaba cartas de amor cortes.",
+        "elemento": "Agua",
+        "astrologia": "Piscis",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 146,
+        "suit": "Copas",
+        "name": "Reina de Copas",
+        "file": "arcanosmenores/copasreina",
+        "meaning": {
+            "upright": "Intuición, empatía y apoyo emocional.",
+            "reversed": "Dependencia emocional, fronteras débiles."
+        },
+        "history": "La reina de copas recoge la tradicion de consejeras curativas que servian en cortes renacentistas.",
+        "elemento": "Agua",
+        "astrologia": "Escorpio",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 147,
+        "suit": "Copas",
+        "name": "Rey de Copas",
+        "file": "arcanosmenores/copasrey",
+        "meaning": {
+            "upright": "Equilibrio emocional, control empático.",
+            "reversed": "Manipulación afectiva."
+        },
+        "history": "El rey de copas sintetiza a los reyes navegantes que regian con diplomacia y dominio de mareas.",
+        "elemento": "Agua",
+        "astrologia": "Cáncer",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 148,
+        "suit": "Espadas",
+        "name": "Sota de Espadas",
+        "file": "arcanosmenores/espadassota",
+        "meaning": {
+            "upright": "Curiosidad mental, aprendiz crítico.",
+            "reversed": "Desinformación, inmadurez intelectual."
+        },
+        "history": "La sota de espadas representa a los aprendices que custodiaban archivos militares y noticias estrategicas.",
+        "elemento": "Aire",
+        "astrologia": "Aire / Géminis-Libra-Acuario",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 149,
+        "suit": "Espadas",
+        "name": "Caballo de Espadas",
+        "file": "arcanosmenores/espadascaballo",
+        "meaning": {
+            "upright": "Pensamiento rápido, confrontación.",
+            "reversed": "Impulsividad verbal, conflicto innecesario."
+        },
+        "history": "El caballo de espadas se inspira en cronicas sajonas sobre incursiones rapidas de caballeria ligera.",
+        "elemento": "Aire",
+        "astrologia": "Géminis",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 150,
+        "suit": "Espadas",
+        "name": "Reina de Espadas",
+        "file": "arcanosmenores/espadasreina",
+        "meaning": {
+            "upright": "Claridad, juicio justo.",
+            "reversed": "Frialdad, dureza excesiva."
+        },
+        "history": "La reina de espadas honra a viudas gobernadoras que dictaban justicia con mente aguda en ausencia de reyes.",
+        "elemento": "Aire",
+        "astrologia": "Libra",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 151,
+        "suit": "Espadas",
+        "name": "Rey de Espadas",
+        "file": "arcanosmenores/espadasrey",
+        "meaning": {
+            "upright": "Autoridad intelectual, ley.",
+            "reversed": "Abuso de poder, dogmatismo."
+        },
+        "history": "El rey de espadas rememora magistrados ilustrados que codificaron leyes durante la Ilustracion.",
+        "elemento": "Aire",
+        "astrologia": "Acuario",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 152,
+        "suit": "Oros",
+        "name": "Sota de Oros",
+        "file": "arcanosmenores/orossota",
+        "meaning": {
+            "upright": "Practicidad joven, aprendizaje de oficio.",
+            "reversed": "Falta de enfoque, distracción material."
+        },
+        "history": "La sota de oros simboliza estudiantes de contabilidad que registraban inventarios en casas de comercio.",
+        "elemento": "Tierra",
+        "astrologia": "Tierra / Tauro-Virgo-Capricornio",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 153,
+        "suit": "Oros",
+        "name": "Caballo de Oros",
+        "file": "arcanosmenores/oroscaballo",
+        "meaning": {
+            "upright": "Trabajo persistente, progreso estable.",
+            "reversed": "Rutina estancada, Terquedad."
+        },
+        "history": "El caballo de oros reproduce a correos mercantiles que llevaban contratos a traves de rutas seguras.",
+        "elemento": "Tierra",
+        "astrologia": "Virgo",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 154,
+        "suit": "Oros",
+        "name": "Reina de Oros",
+        "file": "arcanosmenores/orosreina",
+        "meaning": {
+            "upright": "Abundancia práctica, cuidado y seguridad.",
+            "reversed": "Materialismo, sobreprotección."
+        },
+        "history": "La reina de oros describe matriarcas que administraban fincas, asegurando bienestar para su clan.",
+        "elemento": "Tierra",
+        "astrologia": "Capricornio",
+        "respuesta": "Sí"
+    },
+    {
+        "id": 155,
+        "suit": "Oros",
+        "name": "Rey de Oros",
+        "file": "arcanosmenores/orosrey",
+        "meaning": {
+            "upright": "Éxito material, autoridad financiera.",
+            "reversed": "Avaricia, prioridades distorsionadas."
+        },
+        "history": "El rey de oros refleja a los patricios que financiaron obras publicas y bancos en las republicas italianas.",
+        "elemento": "Tierra",
+        "astrologia": "Tauro",
+        "respuesta": "Sí"
+    }
+]
